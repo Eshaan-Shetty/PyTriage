@@ -13,8 +13,8 @@
 Follow these steps to get a copy of the project up and running on your local machine.
 
 ### 1. Clone the Repository
-First, open your terminal or command prompt and clone the repository using Git:
-git clone [https://github.com/Eshaan-Shetty/pytriage.git](https://github.com/Eshaan-Shetty/pytriage.git)
+First, open your terminal or command prompt and clone the repository using Git:<br>
+git clone [https://github.com/Eshaan-Shetty/pytriage.git](https://github.com/Eshaan-Shetty/pytriage.git)<br>
 cd pytriage
 
 ## 🛠️ Prerequisites & Installation
@@ -31,6 +31,6 @@ python pytriage.py <path_to_file>
 python pytriage.py sample_document.pdf
 
 ## 📂 Project Structure
-pytriage.py - The main Python script containing the triage logic. <br><br>
-Project_Presentation.pptx - A PowerPoint presentation detailing the project's goals, methodology, and results.<br><br>
-README.md - Project documentation and setup instructions.
+* pytriage.py - The main Python script containing the triage logic.<br>
+* Project_Presentation.pptx - A PowerPoint presentation detailing the project's goals, methodology, and results.<br>
+* README.md - Project documentation and setup instructions.
